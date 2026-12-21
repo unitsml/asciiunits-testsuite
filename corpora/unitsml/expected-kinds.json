@@ -1,6 +1,6 @@
 {
   "format": "asciiunits-oracle/v1",
-  "source": "unitsml 0.6.19",
+  "source": "unitsml 0.6.21",
   "cases": [
     {
       "input": "m",
@@ -16,7 +16,7 @@
     },
     {
       "input": "degK",
-      "kind": "reject"
+      "kind": "accept"
     },
     {
       "input": "kg",
