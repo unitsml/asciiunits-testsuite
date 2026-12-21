@@ -1,0 +1,11 @@
+{
+  "artifact_checksum": "sha256:2159dfb6e4faaf04a846ed351dd84b545d4ecfeb3c33905bea378ac97cc4ab48",
+  "compiler_version": "1.5.9",
+  "cases": 143,
+  "source_commit": "3a380db326c6abd66e64010fcda972a796a57e8a",
+  "files_sha256": {
+    "corpus.json": "sha256:22c0d336dba7b2c85d6f1c96b9282381b87d302d3104bd9388d54e734a344a9c",
+    "expected-kinds.json": "sha256:c588542bd788f791b223b65270642752b4d4fd0cdd08633bad8814840b6c15b9",
+    "inputs.txt": "sha256:48f4f0f61c6f87e02349537567d4094b04cec2c6771e14161787dccb0ed521f9"
+  }
+}
