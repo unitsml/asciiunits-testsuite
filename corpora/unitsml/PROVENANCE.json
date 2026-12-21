@@ -1,31 +1,31 @@
 {
   "producer": "unitsml/asciiunits",
-  "producer_commit": "3e778d95b51e4536fec02a3c419a50497e6caad3",
+  "producer_commit": "930b7b7c920a42910e41c0485573e7bc708a43af",
   "producer_script": "scripts/regen_contracts.rb (rake contracts:regen), oracle via scripts/gen_oracle.rb",
   "copied_verbatim_from": [
     "corpora/unitsml/corpus.json",
     "corpora/unitsml/expected-kinds.json",
     "corpora/unitsml/inputs.txt"
   ],
-  "artifact_checksum": "sha256:2159dfb6e4faaf04a846ed351dd84b545d4ecfeb3c33905bea378ac97cc4ab48",
-  "artifact_json_sha256": "sha256:904f5cde182d6a1c5e613535d33a1ef70108e07c04bd8e6b265b461b91c6cfa4",
-  "grammar_source_hash": "sha256:2dc5e41f5209f6fe78dc90299006b33db78433ee0eb1fcea79312728f54dc4e3",
-  "compiler_version": "1.5.9",
-  "grammar_edition": 3,
+  "artifact_checksum": "sha256:024f448366e83715ab55695f0772e44b3fba4b32141e1e8ffdd08b828c0df298",
+  "artifact_json_sha256": "sha256:246e3d6dc9b76cb9c2fc0c83286feac17fed716d1be9580c04acb23756677ad5",
+  "grammar_source_hash": "sha256:be1ee2f6f7d15a4c8be91eddf45a26ab330967063458d0fe61588a233cb0ba59",
+  "compiler_version": "1.8.18.3",
+  "grammar_edition": 4,
   "files_sha256": {
-    "corpus.json": "sha256:22c0d336dba7b2c85d6f1c96b9282381b87d302d3104bd9388d54e734a344a9c",
-    "expected-kinds.json": "sha256:c588542bd788f791b223b65270642752b4d4fd0cdd08633bad8814840b6c15b9",
-    "inputs.txt": "sha256:48f4f0f61c6f87e02349537567d4094b04cec2c6771e14161787dccb0ed521f9"
+    "corpus.json": "sha256:8c3fd84552db20918c599ddf6aed1105fda09de7d7592cf759fc968013593bdc",
+    "expected-kinds.json": "sha256:b3f1483d4063958a84ea329e27a2056d894ef76f50480d0bd9258c2bc9019de7",
+    "inputs.txt": "sha256:892dd135a412208b55d8b629b54d7ea6a6f9e67175b95dbf4fc20bb6028bdde1"
   },
   "supersedes": {
-    "artifact_checksum": "sha256:3a5d423ea975d46e9ab4b98a652e9276849f540226466dbacdd5001b2f6a5016",
-    "compiler_version": "1.5.8",
-    "testsuite_commit": "705debf93cf24efc22ed4eda502cadd0ace747f1",
-    "difference": "143/143 cases same input and kind; all 143 trees identical. The artifact's terminal tables gained the unitsdb v2.2.4 vocabulary (128 tokens: the dated SI realizations, the localization units, degK), and none of the corpus inputs' parses changed (asciiunits 0.1.11).",
-    "preserved_at": "generations/3a5d423ea975d46e9ab4b98a652e9276849f540226466dbacdd5001b2f6a5016",
+    "artifact_checksum": "sha256:2159dfb6e4faaf04a846ed351dd84b545d4ecfeb3c33905bea378ac97cc4ab48",
+    "compiler_version": "1.5.9",
+    "testsuite_commit": "3a380db326c6abd66e64010fcda972a796a57e8a",
+    "difference": "142/143 cases identical (input, kind, tree); degK moved from accept to reject (unitsdb v2.2.6 removes the obsolete degK symbol); the artifact tables drop degK and the angle-minute/second prime ids. Compiler parsanol 1.8.18.3; the grammar carries the documented duplicate-capture lint opt-out.",
+    "preserved_at": "generations/2159dfb6e4faaf04a846ed351dd84b545d4ecfeb3c33905bea378ac97cc4ab48",
     "files_sha256": {
-      "corpus.json": "sha256:deacefbd7f320b554ae1d9998dadceaba29382aa8ba349f339eac67ab14fac0a",
-      "expected-kinds.json": "sha256:fb2bc43b454751f4020937eb08e6da6e6f613f072adaaf26e606d3b6ba88b2cf",
+      "corpus.json": "sha256:22c0d336dba7b2c85d6f1c96b9282381b87d302d3104bd9388d54e734a344a9c",
+      "expected-kinds.json": "sha256:c588542bd788f791b223b65270642752b4d4fd0cdd08633bad8814840b6c15b9",
       "inputs.txt": "sha256:48f4f0f61c6f87e02349537567d4094b04cec2c6771e14161787dccb0ed521f9"
     }
   }
