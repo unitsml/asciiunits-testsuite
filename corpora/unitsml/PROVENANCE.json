@@ -1,32 +1,32 @@
 {
   "producer": "unitsml/asciiunits",
-  "producer_commit": "07d1a47b36be4c316b5e17ab260ac0d349d19d9e",
+  "producer_commit": "89e571e1232812984144975505179e26e75a16f8",
   "producer_script": "scripts/regen_contracts.rb (rake contracts:regen), oracle via scripts/gen_oracle.rb",
   "copied_verbatim_from": [
     "corpora/unitsml/corpus.json",
     "corpora/unitsml/expected-kinds.json",
     "corpora/unitsml/inputs.txt"
   ],
-  "artifact_checksum": "sha256:abdfba4b290fc63e37d7c96bf264bbe7f93c61735e9fda8041517954f19605cc",
-  "artifact_json_sha256": "sha256:29ca7668a096c8ab7553c3ccf0ed8fbd51bb0f60f53f8f238451362cdb6ecb58",
-  "grammar_source_hash": "sha256:be1ee2f6f7d15a4c8be91eddf45a26ab330967063458d0fe61588a233cb0ba59",
-  "compiler_version": "1.8.18.4",
+  "artifact_checksum": "sha256:21daa48ce3029a43a8e430495feaa29c4a616a31562ecd267acc396d6d708429",
+  "artifact_json_sha256": "sha256:20ba387f5479b55e2bc44ffe3e740842aacaf0b1e35b5aea9df70ab3b5b26e42",
+  "grammar_source_hash": "sha256:9f8f5e6d767066b5754c8b4c0aea4fbdece686eafc6d007c2128881c9dc06906",
+  "compiler_version": "1.8.20.9",
   "grammar_edition": 4,
   "files_sha256": {
-    "corpus.json": "sha256:5a98c39cb07cf5b06eb9e9a0a1086f0fcb4b89daaecd3c539978f4a26c2045d7",
-    "expected-kinds.json": "sha256:d3cb2567c0c38cdd55924bde376f9d5d5f942e132403b47ff709bbfe5f251e93",
-    "inputs.txt": "sha256:48f4f0f61c6f87e02349537567d4094b04cec2c6771e14161787dccb0ed521f9"
+    "corpus.json": "sha256:35e3d067cefdd62e2ec80e0c550a86460823e0d564880603621249e03d5de4dc",
+    "expected-kinds.json": "sha256:2be0a31451d0e8f28d44c20339c7b409cab3aa4732a486164c91885a503d37d5",
+    "inputs.txt": "sha256:9db7ebdb3082c8f01582575fb0a984e19b42545be47fa5ea4e1bf07807af898d"
   },
   "supersedes": {
-    "artifact_checksum": "sha256:024f448366e83715ab55695f0772e44b3fba4b32141e1e8ffdd08b828c0df298",
-    "compiler_version": "1.8.18.3",
-    "testsuite_commit": "63af6cc12a3f28a0017b46079ded06cb26eb0da4",
-    "difference": "142/143 cases identical (input, kind, tree); degK moved from reject back to accept with its unit tree and the artifact tables restore the degK token after unitsdb v2.2.7 reinstated it as a compatibility symbol on kelvin and kelvin_1967 (the angle-minute/second prime removals from unitsdb v2.2.6 remain). Compiler parsanol 1.8.18.4.",
-    "preserved_at": "generations/024f448366e83715ab55695f0772e44b3fba4b32141e1e8ffdd08b828c0df298",
+    "artifact_checksum": "sha256:abdfba4b290fc63e37d7c96bf264bbe7f93c61735e9fda8041517954f19605cc",
+    "compiler_version": "1.8.18.4",
+    "testsuite_commit": "a5519cb96f477e165193a408e6dfe6b430e56dd2",
+    "difference": "Artifact recompiled by parsanol 1.8.20.9 after removal of stale wording from the grammar comments; all 143 cases keep the same input, kind and parse tree.",
+    "preserved_at": "generations/abdfba4b290fc63e37d7c96bf264bbe7f93c61735e9fda8041517954f19605cc",
     "files_sha256": {
-      "corpus.json": "sha256:8c3fd84552db20918c599ddf6aed1105fda09de7d7592cf759fc968013593bdc",
-      "expected-kinds.json": "sha256:b3f1483d4063958a84ea329e27a2056d894ef76f50480d0bd9258c2bc9019de7",
-      "inputs.txt": "sha256:892dd135a412208b55d8b629b54d7ea6a6f9e67175b95dbf4fc20bb6028bdde1"
+      "corpus.json": "sha256:5a98c39cb07cf5b06eb9e9a0a1086f0fcb4b89daaecd3c539978f4a26c2045d7",
+      "expected-kinds.json": "sha256:d3cb2567c0c38cdd55924bde376f9d5d5f942e132403b47ff709bbfe5f251e93",
+      "inputs.txt": "sha256:48f4f0f61c6f87e02349537567d4094b04cec2c6771e14161787dccb0ed521f9"
     }
   }
 }
