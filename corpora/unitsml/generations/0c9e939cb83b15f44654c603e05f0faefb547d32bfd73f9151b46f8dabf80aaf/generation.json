@@ -1,0 +1,12 @@
+{
+  "source_repository": "https://github.com/unitsml/asciiunits-testsuite",
+  "source_commit": "fda74f6562ff5300fcff45fbb5f45637a999b31a",
+  "artifact_checksum": "sha256:0c9e939cb83b15f44654c603e05f0faefb547d32bfd73f9151b46f8dabf80aaf",
+  "compiler_version": "1.8.41.0",
+  "cases": 143,
+  "files_sha256": {
+    "corpus.json": "sha256:ae5af60b9d2472488492d43c57310c0eb927144ec754c6fc7b37ce4aeb14862c",
+    "expected-kinds.json": "sha256:2be0a31451d0e8f28d44c20339c7b409cab3aa4732a486164c91885a503d37d5",
+    "inputs.txt": "sha256:9db7ebdb3082c8f01582575fb0a984e19b42545be47fa5ea4e1bf07807af898d"
+  }
+}

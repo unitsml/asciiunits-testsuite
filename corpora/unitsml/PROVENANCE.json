@@ -1,30 +1,30 @@
 {
   "producer": "unitsml/asciiunits",
-  "producer_commit": "fda74f6562ff5300fcff45fbb5f45637a999b31a",
+  "producer_commit": "b0169df4c952bc2a266006b6f60916b2bd7ae08d",
   "producer_script": "scripts/regen_contracts.rb (rake contracts:regen), oracle via scripts/gen_oracle.rb",
   "copied_verbatim_from": [
     "corpora/unitsml/corpus.json",
     "corpora/unitsml/expected-kinds.json",
     "corpora/unitsml/inputs.txt"
   ],
-  "artifact_checksum": "sha256:0c9e939cb83b15f44654c603e05f0faefb547d32bfd73f9151b46f8dabf80aaf",
-  "artifact_json_sha256": "sha256:8fbd5a987c1221c1184ffa0b65785b55b05e29cb32445094b325b41074637565",
+  "artifact_checksum": "sha256:8797b849fdd26f9cc2ebb58cf9354049b996ea017e8d941532b8fc2a83275769",
+  "artifact_json_sha256": "sha256:f8492fc10cde058421497c03d755c0b429cfc2252f50f15aed8a4943d1ba1c37",
   "grammar_source_hash": "sha256:9f8f5e6d767066b5754c8b4c0aea4fbdece686eafc6d007c2128881c9dc06906",
   "compiler_version": "1.8.41.0",
   "grammar_edition": 4,
   "files_sha256": {
-    "corpus.json": "sha256:ae5af60b9d2472488492d43c57310c0eb927144ec754c6fc7b37ce4aeb14862c",
+    "corpus.json": "sha256:5ca0b3e32f47a40351f23a67487121affc6c287fb612707a6a2454b3ea68711e",
     "expected-kinds.json": "sha256:2be0a31451d0e8f28d44c20339c7b409cab3aa4732a486164c91885a503d37d5",
     "inputs.txt": "sha256:9db7ebdb3082c8f01582575fb0a984e19b42545be47fa5ea4e1bf07807af898d"
   },
   "supersedes": {
-    "artifact_checksum": "sha256:b0285e504b050b6854b6f73ba598bb1d820c5914bf5cff9c800ddabb63aeafcb",
-    "compiler_version": "1.8.29.0",
-    "testsuite_commit": "9521ffc8579c3e3e5162b6bb8f015b92bb277891",
-    "difference": "Artifact regenerated from unitsdb v2.2.12 (schema 2.3.0) by parsanol 1.8.41.0, adding the 39 named IEC 62720 units and their CDD symbols and short names; all 143 cases keep the same input, kind and parse tree, so expected-kinds.json and inputs.txt are byte-unchanged and corpus.json differs only in its artifact_checksum binding.",
-    "preserved_at": "generations/b0285e504b050b6854b6f73ba598bb1d820c5914bf5cff9c800ddabb63aeafcb",
+    "artifact_checksum": "sha256:0c9e939cb83b15f44654c603e05f0faefb547d32bfd73f9151b46f8dabf80aaf",
+    "compiler_version": "1.8.41.0",
+    "testsuite_commit": "fda74f6562ff5300fcff45fbb5f45637a999b31a",
+    "difference": "Artifact regenerated from unitsdb v2.2.13 (schema 2.3.0) by parsanol 1.8.41.0, adding the 11 NIST SP 811 units and their symbols and short names; all 143 cases keep the same input, kind and parse tree, so expected-kinds.json and inputs.txt are byte-unchanged and corpus.json differs only in its artifact_checksum binding.",
+    "preserved_at": "generations/0c9e939cb83b15f44654c603e05f0faefb547d32bfd73f9151b46f8dabf80aaf",
     "files_sha256": {
-      "corpus.json": "sha256:b575c09c2991ad51c00ab0a9283b4639e3532a3ce963d7f9aeb32ee92e3d216d",
+      "corpus.json": "sha256:ae5af60b9d2472488492d43c57310c0eb927144ec754c6fc7b37ce4aeb14862c",
       "expected-kinds.json": "sha256:2be0a31451d0e8f28d44c20339c7b409cab3aa4732a486164c91885a503d37d5",
       "inputs.txt": "sha256:9db7ebdb3082c8f01582575fb0a984e19b42545be47fa5ea4e1bf07807af898d"
     }
